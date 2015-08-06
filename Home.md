@@ -12,11 +12,14 @@ What we need:
 * Housing
   * Tents
     * Marcus: two summer-capable tents
+    * Jan: Hopefully one tent for two
   * Chairs
     * Marcus & Philip: need chairs
+    * Buy chairs in Decathlon?
   * Kitchen
-    * aka. do we bring a grill?
+    * aka. do we bring a grill? (Jan proposes to buy one on site)
     * If entropia is really really nice, do we bring a fridge?
+    * Jan has a small gas camoing stove.
 * Life Support
   * Water
   * cold soup of hop and malt
