@@ -18,7 +18,7 @@ What we need:
     * Buy chairs in Decathlon?
   * Kitchen
     * aka. do we bring a grill? (Jan proposes to buy one on site)
-    * If entropia is really really nice, do we bring a fridge?
+    * Fridges are banned by the camp org
     * Jan has a small gas camoing stove.
 * Life Support
   * Water
